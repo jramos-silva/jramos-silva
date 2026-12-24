@@ -18,8 +18,9 @@ En el trabajo además: Google Apps Script y JavaScript
 
 ## Formación
 
-- Ingeniería Civil Industrial, Universidad Andrés Bello (Cum Laude)
-- Certificado Profesional de Ciencia de Datos de IBM (en curso)
+- Ingeniería Civil Industrial, Universidad Andrés Bello.
+- Técnico Nivel Superior en Mantenimiento Electromecánico, Mención Industrias.
+- Técnico Nivel Medio en Electricidad.
 
 ## Contacto
 
@@ -37,6 +38,6 @@ I'm an industrial engineer who uses data to improve operations: BI dashboards, p
 
 **Tools**: Python (pandas, scikit-learn) · SQL (SQLite, window functions) · Power BI (DAX, Power Query) · Git · Google Apps Script and JavaScript
 
-**Education**: B.Sc. in Industrial Civil Engineering, Universidad Andrés Bello (Cum Laude) · IBM Data Science Professional Certificate (in progress)
+**Education**: B.Sc. in Industrial Civil Engineering, Universidad Andrés Bello (Cum Laude)
 
 **Contact**: [LinkedIn](https://linkedin.com/in/javier-ramos-silva) · [ramos.silva.javier@gmail.com](mailto:ramos.silva.javier@gmail.com)
