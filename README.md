@@ -18,7 +18,7 @@ En el trabajo además: Google Apps Script y JavaScript
 
 ## Formación
 
-- Ingeniería Civil Industrial, Universidad Andrés Bello.
+- Ingeniería Civil Industrial, Universidad Andrés Bello (Cum Laude).
 - Técnico Nivel Superior en Mantenimiento Electromecánico, Mención Industrias.
 - Técnico Nivel Medio en Electricidad.
 
@@ -28,7 +28,7 @@ En el trabajo además: Google Apps Script y JavaScript
 
 ## English version
 
-I'm an industrial engineer who uses data to improve operations: BI dashboards, process automation and machine learning with Python. I'm looking for a role in data, BI or process automation.
+I'm an industrial engineer who uses data to improve operations: BI dashboards, process automation and machine learning with Python.
 
 **Projects**
 
