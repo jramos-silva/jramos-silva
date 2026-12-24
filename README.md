@@ -6,12 +6,15 @@ Ingeniero Civil Industrial. Trabajo con datos para mejorar operaciones: paneles 
 
 ## Proyectos
 
+- [**¿Cuánto cuesta el diésel según la región?**](https://github.com/jramos-silva/diesel-chile-sql-powerbi): precios de la CNE desde 1994 con Python, SQL y un panel de Power BI. En los últimos 12 meses el litro costó en promedio $141 más en Magallanes que en la Región Metropolitana.
 - [**¿Reviso este camión o no?**](https://github.com/jramos-silva/fallas-aps-camiones): cuándo mandar un camión a revisión si dejar pasar una falla cuesta 50 veces más que revisar de más. Con datos públicos de Scania, el costo en prueba baja de 156.250 a 13.030 unidades.
 - [**Detección de cargas de combustible atípicas**](https://github.com/jramos-silva/deteccion-cargas-atipicas): reglas fijas, z-score e Isolation Forest sobre datos sintéticos. Revisando el 2 % de las cargas, el modelo llega a 0,75 de precisión contra 0,38 del z-score.
 
 ## Herramientas
 
-Power BI (DAX, Power Query) · Python (pandas, scikit-learn) · SQL · Google Apps Script · JavaScript · Git
+En estos proyectos: Python (pandas, scikit-learn) · SQL (SQLite, funciones de ventana) · Power BI (DAX, Power Query) · Git
+
+En el trabajo además: Google Apps Script y JavaScript
 
 ## Formación
 
