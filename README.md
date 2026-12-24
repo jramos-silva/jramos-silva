@@ -4,8 +4,6 @@ Ingeniero Civil Industrial. Trabajo con datos para mejorar operaciones: paneles 
 
 *Industrial engineer working on data, BI and process automation. Based in Valparaíso, Chile. [English version below](#english-version).*
 
-Busco un rol en datos, BI o automatización de procesos.
-
 ## Proyectos
 
 - [**¿Cuánto cuesta el diésel según la región?**](https://github.com/jramos-silva/diesel-chile-sql-powerbi): precios de la CNE desde 1994 con Python, SQL y un panel de Power BI. En los últimos 12 meses el litro costó en promedio $141 más en Magallanes que en la Región Metropolitana.
