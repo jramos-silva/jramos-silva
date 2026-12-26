@@ -4,9 +4,9 @@ I use data to improve operations: BI dashboards, process automation and machine 
 
 <img src="assets/t-proyectos.svg" alt="Projects">
 
-<a href="https://github.com/jramos-silva/diesel-chile-sql-powerbi"><img src="assets/diesel.svg" width="100%" alt="Diesel Chile: price by region. Magallanes is $141 per litre above the Metropolitan Region"></a>
-<a href="https://github.com/jramos-silva/fallas-aps-camiones"><img src="assets/aps.svg" width="100%" alt="Truck failures: when to inspect. Cost of errors down 92%"></a>
-<a href="https://github.com/jramos-silva/deteccion-cargas-atipicas"><img src="assets/cargas.svg" width="100%" alt="Fuel anomalies: 0.75 precision against 0.38 for z-score"></a>
+<a href="https://github.com/jramos-silva/diesel-chile-sql-powerbi"><img src="assets/diesel.svg" width="100%" alt="Price analytics: diesel by region in Chile. Magallanes is $141 per litre above the Metropolitan Region"></a>
+<a href="https://github.com/jramos-silva/fallas-aps-camiones"><img src="assets/aps.svg" width="100%" alt="Predictive maintenance: when to inspect a truck. Cost of errors down 92%"></a>
+<a href="https://github.com/jramos-silva/deteccion-cargas-atipicas"><img src="assets/cargas.svg" width="100%" alt="Anomaly detection in fuel loads: 0.75 precision against 0.38 for z-score"></a>
 
 <img src="assets/t-herramientas.svg" alt="Tools">
 
